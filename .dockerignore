@@ -1,0 +1,8 @@
+.git/
+.DS_Store
+*.json
+*.log
+.env
+bitwarden-backup-*.json
+backups/
+README.md
